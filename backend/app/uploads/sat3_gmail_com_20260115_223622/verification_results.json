@@ -1,0 +1,30 @@
+{
+  "user_folder": "uploads/sat3_gmail_com_20260115_223622",
+  "verification_timestamp": "2026-01-15T22:36:38.712047",
+  "verification_service": "Amazon Rekognition",
+  "live_photo": "live_photo_20260115_223637.jpg",
+  "live_photo_status": "face_detected",
+  "documents": [
+    {
+      "document_name": "20260115_223631_IMG_7583.jpg",
+      "file_type": ".jpg",
+      "status": "failed",
+      "faces_detected": 1,
+      "verification_details": {
+        "match": false,
+        "similarity": 0.0,
+        "confidence": 0.0,
+        "threshold": 80.0,
+        "model": "Amazon Rekognition"
+      },
+      "error": "Face does not match live photo"
+    }
+  ],
+  "overall_status": "failed",
+  "summary": {
+    "total_documents": 1,
+    "documents_passed": 0,
+    "documents_failed": 1,
+    "faces_detected_in_live_photo": 1
+  }
+}

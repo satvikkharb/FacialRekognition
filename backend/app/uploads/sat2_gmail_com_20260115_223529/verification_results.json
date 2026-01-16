@@ -1,0 +1,29 @@
+{
+  "user_folder": "uploads/sat2_gmail_com_20260115_223529",
+  "verification_timestamp": "2026-01-15T22:35:58.770290",
+  "verification_service": "Amazon Rekognition",
+  "live_photo": "live_photo_20260115_223557.jpg",
+  "live_photo_status": "face_detected",
+  "documents": [
+    {
+      "document_name": "20260115_223551_Voter ID card_Satvik.pdf",
+      "file_type": ".pdf",
+      "status": "passed",
+      "faces_detected": 1,
+      "verification_details": {
+        "match": true,
+        "similarity": 99.84,
+        "confidence": 99.84,
+        "threshold": 80.0,
+        "model": "Amazon Rekognition"
+      }
+    }
+  ],
+  "overall_status": "passed",
+  "summary": {
+    "total_documents": 1,
+    "documents_passed": 1,
+    "documents_failed": 0,
+    "faces_detected_in_live_photo": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "user_folder": "uploads/satvikkharb8_gmail_com_20260113_231834",
+  "verification_timestamp": "2026-01-13T23:19:07.552135",
+  "verification_service": "Amazon Rekognition",
+  "live_photo": "live_photo_20260113_231905.jpg",
+  "live_photo_status": "face_detected",
+  "documents": [
+    {
+      "document_name": "20260113_231858_Pan card.pdf",
+      "file_type": ".pdf",
+      "status": "passed",
+      "faces_detected": 1,
+      "verification_details": {
+        "match": true,
+        "similarity": 98.08,
+        "confidence": 98.08,
+        "threshold": 80.0,
+        "model": "Amazon Rekognition"
+      }
+    }
+  ],
+  "overall_status": "passed",
+  "summary": {
+    "total_documents": 1,
+    "documents_passed": 1,
+    "documents_failed": 0,
+    "faces_detected_in_live_photo": 1
+  }
+}

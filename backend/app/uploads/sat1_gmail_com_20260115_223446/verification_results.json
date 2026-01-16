@@ -1,0 +1,29 @@
+{
+  "user_folder": "uploads/sat1_gmail_com_20260115_223446",
+  "verification_timestamp": "2026-01-15T22:34:58.836943",
+  "verification_service": "Amazon Rekognition",
+  "live_photo": "live_photo_20260115_223457.jpg",
+  "live_photo_status": "face_detected",
+  "documents": [
+    {
+      "document_name": "20260115_223451_IMG_3697.jpg",
+      "file_type": ".jpg",
+      "status": "passed",
+      "faces_detected": 1,
+      "verification_details": {
+        "match": true,
+        "similarity": 99.76,
+        "confidence": 99.76,
+        "threshold": 80.0,
+        "model": "Amazon Rekognition"
+      }
+    }
+  ],
+  "overall_status": "passed",
+  "summary": {
+    "total_documents": 1,
+    "documents_passed": 1,
+    "documents_failed": 0,
+    "faces_detected_in_live_photo": 1
+  }
+}

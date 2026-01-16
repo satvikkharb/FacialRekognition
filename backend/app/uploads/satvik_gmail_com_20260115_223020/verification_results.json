@@ -1,0 +1,16 @@
+{
+  "user_folder": "uploads/satvik_gmail_com_20260115_223020",
+  "verification_timestamp": "2026-01-15T22:30:39.396296",
+  "verification_service": "Amazon Rekognition",
+  "live_photo": "live_photo_20260115_223038.jpg",
+  "live_photo_status": "no_face_detected",
+  "documents": [],
+  "overall_status": "failed",
+  "summary": {
+    "total_documents": 0,
+    "documents_passed": 0,
+    "documents_failed": 0,
+    "faces_detected_in_live_photo": 0
+  },
+  "error": "No face detected in live photo. Please ensure your face is clearly visible and well-lit."
+}

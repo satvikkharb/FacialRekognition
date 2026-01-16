@@ -1,0 +1,30 @@
+{
+  "user_folder": "uploads/satvik7_gmail_com_20260113_231756",
+  "verification_timestamp": "2026-01-13T23:18:17.464730",
+  "verification_service": "Amazon Rekognition",
+  "live_photo": "live_photo_20260113_231816.jpg",
+  "live_photo_status": "face_detected",
+  "documents": [
+    {
+      "document_name": "20260113_231806_WhatsApp Image 2025-12-19 at 19.07.48 2.jpeg.pdf",
+      "file_type": ".pdf",
+      "status": "failed",
+      "faces_detected": 1,
+      "verification_details": {
+        "match": false,
+        "similarity": 0.0,
+        "confidence": 0.0,
+        "threshold": 80.0,
+        "model": "Amazon Rekognition"
+      },
+      "error": "Face does not match live photo"
+    }
+  ],
+  "overall_status": "failed",
+  "summary": {
+    "total_documents": 1,
+    "documents_passed": 0,
+    "documents_failed": 1,
+    "faces_detected_in_live_photo": 1
+  }
+}
